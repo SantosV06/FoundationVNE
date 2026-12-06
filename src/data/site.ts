@@ -12,12 +12,12 @@ export const org = {
   infoWa: "https://wa.me/13479577821",
   webWa: "https://wa.me/50761628549",
   instagram: "https://www.instagram.com/fundacionv.n.e",
-  addressNy: "433 Sackett St, Brooklyn, NY 11231",
+  addressNy: "152-32 Rockaway Boulevard, Jamaica, NY 11434",
   addressCcs: "Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050",
   ein: "93-4222627",
   founded: "2022",
   hours: "Lunes a viernes, 8:00 a.m. – 5:00 p.m. Fines de semana con cita previa.",
-  mapNy: "https://www.google.com/maps?q=433+Sackett+St,+Brooklyn,+NY+11231&output=embed",
+  mapNy: "https://www.google.com/maps?q=152-32+Rockaway+Boulevard,+Jamaica,+NY+11434&output=embed",
   mapCcs:
     "https://www.google.com/maps?q=Avenida+Andres+Bello+y+transversal+Guaicaipuro,+Caracas&output=embed",
 } as const;
@@ -48,7 +48,7 @@ export const legalPages: Record<
         heading: "Responsable",
         paragraphs: [
           "El responsable del sitio es Fundación Venezuela Nueva Esperanza LLC (Fundación VNE), sociedad de responsabilidad limitada registrada en el Estado de Nueva York, EIN 93-4222627.",
-          "Domicilio en Estados Unidos: 433 Sackett St, Brooklyn, NY 11231. Sede en Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
+          "Domicilio en Estados Unidos: 152-32 Rockaway Boulevard, Jamaica, NY 11434. Sede en Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
           "Las consultas sobre datos personales se atienden en info@foundationvne.com.",
         ],
       },
@@ -168,7 +168,7 @@ export const legalPages: Record<
         heading: "Identidad y aceptación",
         paragraphs: [
           "Estas condiciones regulan el uso de foundationvne.com. Entrar, leer o enviar un formulario implica aceptarlas. Si no está de acuerdo, no use el sitio.",
-          "Lo opera Fundación Venezuela Nueva Esperanza LLC, sociedad de responsabilidad limitada registrada en el Estado de Nueva York, EIN 93-4222627, con domicilio en 433 Sackett St, Brooklyn, NY 11231.",
+          "Lo opera Fundación Venezuela Nueva Esperanza LLC, sociedad de responsabilidad limitada registrada en el Estado de Nueva York, EIN 93-4222627, con domicilio en 152-32 Rockaway Boulevard, Jamaica, NY 11434.",
           "Lo publicado sobre programas, sedes y personas es información institucional. No es asesoría legal, fiscal, migratoria ni financiera, ni una oferta de inversión, de empleo o de plaza en un programa.",
         ],
       },
