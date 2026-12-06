@@ -69,7 +69,7 @@ function Liderazgo() {
             </h1>
             <p>
               <T>
-                Fundación Venezuela Nueva Esperanza es una organización con propósito social fundada en 2022, con sede principal en Brooklyn, Nueva York, y sede operativa en Caracas, Venezuela. Nació de una convicción sencilla y exigente: el desarrollo no se resuelve con ayudas puntuales, se construye con actividad productiva, capacidad propia y estructuras que puedan sostenerse cuando el contexto cambia.
+                Fundación Venezuela Nueva Esperanza es una organización con propósito social fundada en 2022, con sede principal en Jamaica, Queens, Nueva York, y sede operativa en Caracas, Venezuela. Nació de una convicción sencilla y exigente: el desarrollo no se resuelve con ayudas puntuales, se construye con actividad productiva, capacidad propia y estructuras que puedan sostenerse cuando el contexto cambia.
               </T>
             </p>
           </div>
