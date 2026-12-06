@@ -289,7 +289,7 @@ function Home() {
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
           <Place
             label={t("Sede principal")}
-            place={t("Brooklyn, Nueva York")}
+            place={t("Jamaica, Queens, Nueva York")}
             address={org.addressNy}
             map={org.mapNy}
           />
