@@ -212,6 +212,14 @@ function Home() {
           <p className="editorial-justify mt-4 leading-relaxed text-cream/80">
             <T>CEO y fundador de Fundación VNE.</T>
           </p>
+          <img
+            src={media.ceo}
+            alt={t("Fotografía de Wilmer J. Solorzano")}
+            loading="lazy"
+            width={640}
+            height={480}
+            className="mt-6 max-h-80 w-full rounded-xl object-cover object-center"
+          />
           <Link
             to="/liderazgo"
             className="mt-auto inline-flex items-center gap-2 pt-8 text-sm font-bold text-gold"
