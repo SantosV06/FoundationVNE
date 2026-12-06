@@ -202,7 +202,7 @@ export const catalog: Record<string, readonly [string, string]> = {
   "Sumarme como voluntario": ["Join as a volunteer", "Participar como voluntário"],
   "Dónde operamos": ["Where we operate", "Onde atuamos"],
   "Sede principal": ["Main headquarters", "Sede principal"],
-  "Brooklyn, Nueva York": ["Brooklyn, New York", "Brooklyn, Nova York"],
+  "Jamaica, Queens, Nueva York": ["Jamaica, Queens, New York", "Jamaica, Queens, Nova York"],
   "Sede operativa": ["Operations office", "Sede operacional"],
   "Caracas, Venezuela": ["Caracas, Venezuela", "Caracas, Venezuela"],
   "Casas VNE | Modelo comunitario autosostenible": [
@@ -844,10 +844,10 @@ export const catalog: Record<string, readonly [string, string]> = {
       "The controller of this site is Fundación Venezuela Nueva Esperanza LLC (Fundación VNE), a limited liability company registered in the State of New York, EIN 93-4222627.",
       "O responsável por este site é a Fundación Venezuela Nueva Esperanza LLC (Fundación VNE), sociedade de responsabilidade limitada registrada no Estado de Nova York, EIN 93-4222627.",
     ],
-  "Domicilio en Estados Unidos: 433 Sackett St, Brooklyn, NY 11231. Sede en Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.":
+  "Domicilio en Estados Unidos: 152-32 Rockaway Boulevard, Jamaica, NY 11434. Sede en Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.":
     [
-      "Address in the United States: 433 Sackett St, Brooklyn, NY 11231. Office in Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
-      "Endereço nos Estados Unidos: 433 Sackett St, Brooklyn, NY 11231. Sede em Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
+      "Address in the United States: 152-32 Rockaway Boulevard, Jamaica, NY 11434. Office in Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
+      "Endereço nos Estados Unidos: 152-32 Rockaway Boulevard, Jamaica, NY 11434. Sede em Caracas: Av. Andrés Bello, tercera transversal de Guaicaipuro, Quinta Raquel, Caracas 1050.",
     ],
   "Las consultas sobre datos personales se atienden en info@foundationvne.com.": [
     "Questions about personal data are handled at info@foundationvne.com.",
@@ -1019,10 +1019,10 @@ export const catalog: Record<string, readonly [string, string]> = {
       "These terms govern use of foundationvne.com. Entering, reading or submitting a form means you accept them. If you do not agree, do not use the site.",
       "Estas condições regulam o uso de foundationvne.com. Entrar, ler ou enviar um formulário implica aceitá-las. Se não concordar, não use o site.",
     ],
-  "Lo opera Fundación Venezuela Nueva Esperanza LLC, sociedad de responsabilidad limitada registrada en el Estado de Nueva York, EIN 93-4222627, con domicilio en 433 Sackett St, Brooklyn, NY 11231.":
+  "Lo opera Fundación Venezuela Nueva Esperanza LLC, sociedad de responsabilidad limitada registrada en el Estado de Nueva York, EIN 93-4222627, con domicilio en 152-32 Rockaway Boulevard, Jamaica, NY 11434.":
     [
-      "It is operated by Fundación Venezuela Nueva Esperanza LLC, a limited liability company registered in the State of New York, EIN 93-4222627, with its address at 433 Sackett St, Brooklyn, NY 11231.",
-      "É operado pela Fundación Venezuela Nueva Esperanza LLC, sociedade de responsabilidade limitada registrada no Estado de Nova York, EIN 93-4222627, com endereço em 433 Sackett St, Brooklyn, NY 11231.",
+      "It is operated by Fundación Venezuela Nueva Esperanza LLC, a limited liability company registered in the State of New York, EIN 93-4222627, with its address at 152-32 Rockaway Boulevard, Jamaica, NY 11434.",
+      "É operado pela Fundación Venezuela Nueva Esperanza LLC, sociedade de responsabilidade limitada registrada no Estado de Nova York, EIN 93-4222627, com endereço em 152-32 Rockaway Boulevard, Jamaica, NY 11434.",
     ],
   "Lo publicado sobre programas, sedes y personas es información institucional. No es asesoría legal, fiscal, migratoria ni financiera, ni una oferta de inversión, de empleo o de plaza en un programa.":
     [
