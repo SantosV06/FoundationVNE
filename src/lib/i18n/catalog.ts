@@ -184,6 +184,10 @@ export const catalog: Record<string, readonly [string, string]> = {
   "Conoce Fundación VNE": ["Get to know Fundación VNE", "Conheça a Fundación VNE"],
   Misión: ["Mission", "Missão"],
   "Wilmer Solórzano": ["Wilmer Solórzano", "Wilmer Solórzano"],
+  "Fotografía de Wilmer J. Solorzano": [
+    "Photograph of Wilmer J. Solorzano",
+    "Fotografia de Wilmer J. Solorzano",
+  ],
   "Estructura y equipo": ["Structure and team", "Estrutura e equipe"],
   "Modelo de Casas VNE": ["Casas VNE model", "Modelo das Casas VNE"],
   "Modelo territorial": ["Territorial model", "Modelo territorial"],
