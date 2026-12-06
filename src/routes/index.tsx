@@ -217,8 +217,8 @@ function Home() {
             alt={t("Fotografía de Wilmer J. Solorzano")}
             loading="lazy"
             width={640}
-            height={480}
-            className="mt-6 max-h-80 w-full rounded-xl object-cover object-center"
+            height={853}
+            className="mx-auto mt-6 aspect-[3/4] w-full max-w-sm rounded-xl object-cover object-top"
           />
           <Link
             to="/liderazgo"
