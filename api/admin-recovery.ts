@@ -21,7 +21,7 @@ async function sendResetEmail(email: string, token: string) {
   const senderName = process.env.BREVO_SENDER_NAME || 'Fundación Venezuela Nueva Esperanza';
   if (!apiKey) throw new Error('BREVO_API_KEY missing');
 
-  const resetUrl = `https://foundationvne.vercel.app/?reset=${token}`;
+  const resetUrl = `https://foundationvne.com/?reset=${token}`;
 
   const body = {
     sender: { email: senderEmail, name: senderName },
