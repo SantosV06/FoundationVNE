@@ -73,7 +73,21 @@ export function ErrorPage({
         </div>
         <div className="order-1 flex min-h-52 items-center justify-center lg:order-2 lg:min-h-80">
           {teapot ? (
-            <div className="relative flex h-64 w-64 items-center justify-center" role="img" aria-label="Ilustración de una tetera">
+            <div className="relative flex h-72 w-72 items-center justify-center" role="img" aria-label="Ilustración de una tetera que se niega a preparar café">
+              {/* Taza de café */}
+              <div className="absolute right-2 bottom-16 h-20 w-16 rounded-b-2xl border-4 border-[#6b4226] bg-gradient-to-b from-[#4a2c1a] to-[#2c1810] shadow-lg">
+                <div className="absolute -right-3 top-4 h-8 w-4 rounded-r-full border-2 border-[#6b4226] border-l-0" />
+                <div className="absolute left-1 top-1 h-3 w-10 rounded-full bg-[#8b5a2b]/60" />
+                {/* Vapor */}
+                <div className="absolute -top-4 left-3 h-3 w-1 rounded-full bg-cream/40 animate-pulse" />
+                <div className="absolute -top-6 left-6 h-4 w-1 rounded-full bg-cream/30 animate-pulse delay-150" />
+                <div className="absolute -top-5 left-9 h-3 w-1 rounded-full bg-cream/35 animate-pulse delay-300" />
+              </div>
+              {/* Granos de café */}
+              <div className="absolute left-4 bottom-20 size-4 rotate-12 rounded-full bg-[#4a2c1a] shadow-sm" />
+              <div className="absolute left-8 bottom-16 size-3.5 -rotate-6 rounded-full bg-[#5c3a22] shadow-sm" />
+              <div className="absolute left-12 bottom-22 size-3 rotate-45 rounded-full bg-[#3d2415] shadow-sm" />
+              {/* Tetera */}
               <div className="absolute right-4 top-16 h-20 w-16 rounded-r-full border-[10px] border-gold/70" />
               <div className="absolute left-5 top-24 h-10 w-10 rounded-full border-[9px] border-gold/70" />
               <div className="absolute bottom-10 left-1/2 h-5 w-36 -translate-x-1/2 rounded-full bg-navy/10 dark:bg-black/20" />
