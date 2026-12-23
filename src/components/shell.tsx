@@ -1,7 +1,7 @@
 import { T, useLanguage } from "@/lib/i18n";
 import { LanguageSelector } from "./language-selector";
 import { Link } from "@tanstack/react-router";
-import { Mail, Menu, Moon, Phone, Sun } from "lucide-react";
+import { ArrowUp, Mail, Menu, Moon, Phone, Sun } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { legalLinks, nav, org } from "@/data/site";
 import { media } from "@/data/media";
@@ -40,7 +40,23 @@ function useTheme() {
   return { dark, toggle };
 }
 
+function useShowBackToTop() {
+  const [show, setShow] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShow(window.scrollY > 600);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return show;
+}
+
 export function Shell({ children }: { children: ReactNode }) {
+  const showBackToTop = useShowBackToTop();
+  const { t } = useLanguage();
+
   return (
     <div className="min-h-screen">
       <a
@@ -52,6 +68,16 @@ export function Shell({ children }: { children: ReactNode }) {
       <Header />
       <main id="contenido">{children}</main>
       <Footer />
+      {showBackToTop && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          aria-label={t("Volver arriba")}
+          className="fixed bottom-6 right-6 z-40 grid size-12 place-items-center rounded-full bg-navy text-cream shadow-lg transition hover:bg-navy-mid dark:bg-gold dark:text-navy dark:hover:bg-[#d4b77f]"
+        >
+          <ArrowUp className="size-5" aria-hidden="true" />
+        </button>
+      )}
     </div>
   );
 }
