@@ -342,6 +342,11 @@ function Solicitudes() {
                 className={`mt-2 w-full ${inputStyle}`}
               />
             </label>
+            <p className="mt-2 text-right text-sm">
+              <button type="button" className="text-gold underline" onClick={() => alert("Recuperación de contraseña: usa el endpoint /api/admin-recovery?action=forgot con usuario y email. Contacta al owner para asociar un email a tu cuenta.")}>
+                {t("¿Olvidaste tu contraseña?")}
+              </button>
+            </p>
             {twoFactorRequired && (
               <label className="mt-4 block text-sm font-semibold">
                 {t("Código del autenticador o de recuperación")}
