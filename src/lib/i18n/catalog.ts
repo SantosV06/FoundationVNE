@@ -87,6 +87,7 @@ export const catalog: Record<string, readonly [string, string]> = {
     "Emblema da árvore da Fundación VNE",
   ],
   "Saltar al contenido": ["Skip to content", "Pular para o conteúdo"],
+  "Volver arriba": ["Back to top", "Voltar ao topo"],
   Escape: ["Escape", "Escape"],
   "Fundación VNE": ["Fundación VNE", "Fundación VNE"],
   "Venezuela Nueva Esperanza": ["Venezuela Nueva Esperanza", "Venezuela Nueva Esperanza"],
