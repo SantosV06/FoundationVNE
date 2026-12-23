@@ -41,6 +41,8 @@ Correo con Brevo solo si están `BREVO_API_KEY`, `BREVO_SENDER_EMAIL` y, para el
 - [Guía de operaciones y variables de entorno](docs/OPERATIONS.md)
 - [Política técnica de conservación y eliminación de datos](docs/DATA-RETENTION.md)
 - [Estado y límites de la auditoría de seguridad](docs/SECURITY-REVIEW.md)
+- [Guía de contribución](CONTRIBUTING.md)
+- [Registro de cambios](CHANGELOG.md)
 
 ## Seguridad
 
