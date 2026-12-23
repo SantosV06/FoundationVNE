@@ -92,7 +92,7 @@ export const adminCatalog: Record<string, readonly [string, string]> = {
   "Idioma predeterminado": ["Default language", "Idioma padrão"],
   "Seguridad de mi cuenta · 2FA": ["My account security · 2FA", "Segurança da minha conta · 2FA"],
   "Consultando seguridad…": ["Checking security…", "Consultando segurança…"],
-  "2FA activo. Códigos de recuperación restantes: {count}.": : ["2FA active. Remaining recovery codes: {count}.", "2FA ativo. Códigos de recuperação restantes: {count}."],
+  "2FA activo. Códigos de recuperación restantes: {count}." : ["2FA active. Remaining recovery codes: {count}.", "2FA ativo. Códigos de recuperação restantes: {count}."],
   "2FA desactivado. Protege tu cuenta con una app de autenticación.": ["2FA disabled. Protect your account with an authenticator app.", "2FA desativado. Proteja sua conta com um app de autenticação."],
   "La configuración del autenticador no está disponible. Contacta al operador.": ["Authenticator setup is not available. Contact the operator.", "A configuração do autenticador não está disponível. Contate o operador."],
   "Escanea este código con tu app de autenticación. La configuración caduca en 10 minutos.": ["Scan this code with your authenticator app. Setup expires in 10 minutes.", "Escaneie este código com seu app de autenticação. A configuração expira em 10 minutos."],
