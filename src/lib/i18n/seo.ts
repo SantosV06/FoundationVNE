@@ -19,8 +19,10 @@ export function localizedHead<
   if (!includeSocial) return { ...head, meta: localizedMeta };
   const title = localizedMeta.find((meta) => typeof meta.title === "string")?.title;
   const description = localizedMeta.find((meta) => meta.name === "description")?.content;
+  const origin = typeof __SITE_ORIGIN__ === "string" ? __SITE_ORIGIN__ : "https://foundationvne.com";
   const socialMeta: { property?: string; name?: string; content: string }[] = [
     { property: "og:type", content: "website" },
+    { property: "og:url", content: origin },
     ...(title ? [{ property: "og:title", content: title }] : []),
     ...(description ? [{ property: "og:description", content: description }] : []),
     { property: "og:image", content: "https://foundationvne.com/media/impact.webp" },
