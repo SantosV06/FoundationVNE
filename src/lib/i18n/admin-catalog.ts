@@ -1,6 +1,6 @@
 export const adminCatalog: Record<string, readonly [string, string]> = {
   "Administración privada": ["Private administration", "Administração privada"],
-  "Solicitudes de voluntariado": ["Volunteer applications", "Solicitações de voluntariado"],
+  "Solicitudes de voluntariado": ["Volunteer applications", "Inscrições de voluntariado"],
   "Revisa las solicitudes, registra su avance y conserva un seguimiento del equipo.": ["Review applications, record their progress and keep a record for the team.", "Revise as solicitações, registre o progresso e mantenha um acompanhamento da equipe."],
   "Verificando sesión…": ["Checking session…", "Verificando sessão…"],
   "2FA activado: guarda tus códigos de recuperación": ["2FA enabled: save your recovery codes", "2FA ativado: salve seus códigos de recuperação"],
@@ -8,7 +8,7 @@ export const adminCatalog: Record<string, readonly [string, string]> = {
   "He guardado mis códigos de recuperación": ["I have saved my recovery codes", "Salvei meus códigos de recuperação"],
   "Volver al inicio de sesión": ["Back to login", "Voltar ao login"],
   Usuario: ["Username", "Usuário"],
-  "Contraseña administrativa": ["Administrative password", "Senha administrativa"],
+  "Contraseña administrativa": ["Administrator password", "Senha administrativa"],
   "¿Olvidaste tu contraseña?": ["Forgot your password?", "Esqueceu sua senha?"],
   "Código del autenticador o de recuperación": ["Authenticator or recovery code", "Código do autenticador ou de recuperação"],
   "Introduce los seis dígitos de tu app o uno de tus códigos de recuperación. Cada código se acepta una sola vez.": ["Enter the six digits from your app or one of your recovery codes. Each code is accepted only once.", "Insira os seis dígitos do seu app ou um dos seus códigos de recuperação. Cada código é aceito apenas uma vez."],
