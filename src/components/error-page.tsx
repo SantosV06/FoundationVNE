@@ -74,19 +74,23 @@ export function ErrorPage({
         <div className="order-1 flex min-h-52 items-center justify-center lg:order-2 lg:min-h-80">
           {teapot ? (
             <div className="relative flex h-72 w-72 items-center justify-center" role="img" aria-label="Ilustración de una tetera que se niega a preparar café">
-              {/* Taza de café */}
-              <div className="absolute right-2 bottom-16 h-20 w-16 rounded-b-2xl border-4 border-[#6b4226] bg-gradient-to-b from-[#4a2c1a] to-[#2c1810] shadow-lg">
-                <div className="absolute -right-3 top-4 h-8 w-4 rounded-r-full border-2 border-[#6b4226] border-l-0" />
-                <div className="absolute left-1 top-1 h-3 w-10 rounded-full bg-[#8b5a2b]/60" />
-                {/* Vapor */}
-                <div className="absolute -top-4 left-3 h-3 w-1 rounded-full bg-cream/40 animate-pulse" />
-                <div className="absolute -top-6 left-6 h-4 w-1 rounded-full bg-cream/30 animate-pulse delay-150" />
-                <div className="absolute -top-5 left-9 h-3 w-1 rounded-full bg-cream/35 animate-pulse delay-300" />
+              {/* Taza de café — más grande y visible */}
+              <div className="absolute right-0 bottom-12 h-28 w-24 rounded-b-[1.5rem] border-[5px] border-[#8b5a2b] bg-gradient-to-b from-[#c17a45] via-[#6b3e1f] to-[#3d2415] shadow-2xl shadow-navy/30">
+                {/* Asa */}
+                <div className="absolute -right-5 top-6 h-12 w-6 rounded-r-full border-[4px] border-[#8b5a2b] border-l-0" />
+                {/* Superficie del café */}
+                <div className="absolute left-1.5 top-2 h-5 w-16 rounded-full bg-gradient-to-r from-[#5c3317] via-[#a1622a] to-[#5c3317] shadow-inner" />
+                <div className="absolute left-4 top-3.5 h-2 w-10 rounded-full bg-[#d4a574]/40" />
+                {/* Vapor más visible */}
+                <div className="absolute -top-8 left-4 h-6 w-1.5 rounded-full bg-cream/70 animate-pulse" />
+                <div className="absolute -top-12 left-8 h-8 w-1.5 rounded-full bg-cream/60 animate-pulse" style={{animationDelay:"150ms"}} />
+                <div className="absolute -top-10 left-12 h-7 w-1.5 rounded-full bg-cream/65 animate-pulse" style={{animationDelay:"300ms"}} />
               </div>
-              {/* Granos de café */}
-              <div className="absolute left-4 bottom-20 size-4 rotate-12 rounded-full bg-[#4a2c1a] shadow-sm" />
-              <div className="absolute left-8 bottom-16 size-3.5 -rotate-6 rounded-full bg-[#5c3a22] shadow-sm" />
-              <div className="absolute left-12 bottom-22 size-3 rotate-45 rounded-full bg-[#3d2415] shadow-sm" />
+              {/* Granos de café — más grandes y claros */}
+              <div className="absolute left-2 bottom-16 size-6 rotate-12 rounded-full bg-gradient-to-br from-[#8b5a2b] to-[#3d2415] shadow-md" />
+              <div className="absolute left-8 bottom-12 size-5 -rotate-12 rounded-full bg-gradient-to-br from-[#a1622a] to-[#5c3317] shadow-md" />
+              <div className="absolute left-14 bottom-18 size-4.5 rotate-45 rounded-full bg-gradient-to-br from-[#6b4226] to-[#2c1810] shadow-md" />
+              <div className="absolute left-6 bottom-8 size-3.5 rotate-6 rounded-full bg-[#5c3a22] shadow-sm" />
               {/* Tetera */}
               <div className="absolute right-4 top-16 h-20 w-16 rounded-r-full border-[10px] border-gold/70" />
               <div className="absolute left-5 top-24 h-10 w-10 rounded-full border-[9px] border-gold/70" />
