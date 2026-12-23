@@ -90,7 +90,7 @@ export const adminCatalog: Record<string, readonly [string, string]> = {
   ],
   "Seguridad de mi cuenta · 2FA": ["My account security · 2FA", "Segurança da minha conta · 2FA"],
   "Consultando seguridad…": ["Checking security…", "Consultando segurança…"],
-  "2FA activo. Códigos de recuperación restantes: {count}.": : [
+  "2FA activo. Códigos de recuperación restantes: {count}." : [
     "2FA active. Remaining recovery codes: {count}.",
     "2FA ativo. Códigos de recuperação restantes: {count}.",
   ],
