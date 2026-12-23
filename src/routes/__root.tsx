@@ -68,6 +68,30 @@ export const Route = createRootRoute({
                   description:
                     "VNE es Fundación Venezuela Nueva Esperanza, una organización con propósito social dedicada al desarrollo social y económico mediante proyectos productivos.",
                   email: "info@foundationvne.com",
+                  foundingDate: "2022",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "152-32 Rockaway Boulevard",
+                    addressLocality: "Jamaica",
+                    addressRegion: "NY",
+                    postalCode: "11434",
+                    addressCountry: "US",
+                  },
+                  contactPoint: [
+                    {
+                      "@type": "ContactPoint",
+                      telephone: "+1-347-957-7821",
+                      contactType: "customer support",
+                      email: "info@foundationvne.com",
+                      availableLanguage: ["Spanish", "English", "Portuguese"],
+                    },
+                    {
+                      "@type": "ContactPoint",
+                      telephone: "+1-347-819-5521",
+                      contactType: "executive",
+                      email: "info@foundationvne.com",
+                    },
+                  ],
                   sameAs: ["https://www.instagram.com/fundacionv.n.e/"],
                 },
                 {
