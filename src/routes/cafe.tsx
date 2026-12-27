@@ -1,5 +1,5 @@
 import { localizedHead } from "@/lib/i18n/seo";
-import { T, useLanguage } from "@/lib/i18n";
+import { T } from "@/lib/i18n";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Coffee, ArrowUpRight, Phone } from "lucide-react";
 import { PageIntro, Shell } from "@/components/shell";
@@ -10,7 +10,7 @@ export const Route = createFileRoute("/cafe")({
     localizedHead(
       {
         meta: [
-          { title: "Café V.N.E. | Punto de comida" },
+          { title: "Punto de comida | Fundación VNE" },
           {
             name: "description",
             content:
@@ -25,13 +25,12 @@ export const Route = createFileRoute("/cafe")({
 });
 
 function CafePage() {
-  const { t } = useLanguage();
   return (
     <Shell>
       <PageIntro
         kicker="Unidad productiva"
-        title="Café V.N.E."
-        lede="Punto de comida de Fundación VNE. Sus ingresos se destinan a financiar los programas de la fundación."
+        title="Punto de comida"
+        lede="Restaurante de Fundación VNE. Su actividad está destinada a financiar a la fundación."
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-6 lg:py-20">
@@ -59,14 +58,10 @@ function CafePage() {
             </h3>
             <p className="mt-3 leading-relaxed text-mist dark:text-cream/75">
               <T>
-                Es una unidad productiva cuyo propósito es generar recursos propios para sostener
-                el trabajo de Fundación VNE.
+                Consultas por los teléfonos de administración o de la oficina ejecutiva.
               </T>
             </p>
             <div className="mt-6 space-y-3 text-sm">
-              <p className="font-semibold text-navy dark:text-cream">
-                <T>Consultas</T>
-              </p>
               <a
                 href={`tel:${org.adminTel}`}
                 className="flex items-center gap-2 font-medium text-navy hover:text-gold-deep dark:text-cream dark:hover:text-gold"
@@ -89,23 +84,17 @@ function CafePage() {
       <section className="bg-navy text-cream">
         <div className="mx-auto max-w-6xl px-5 py-16 sm:px-6 lg:py-20">
           <p className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
-            <T>Café V.N.E.</T>
+            <T>Punto de comida</T>
           </p>
           <h2 className="mt-3 max-w-2xl font-display text-3xl sm:text-4xl">
-            <T>Una unidad que contribuye al financiamiento de la fundación.</T>
+            <T>Restaurante de Fundación VNE. Sus ingresos financian a la fundación.</T>
           </h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-cream/80">
-            <T>
-              Las unidades productivas de Fundación VNE, incluido este punto de comida, existen
-              para generar ingresos que se destinan a los programas sociales.
-            </T>
-          </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/genesis"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-6 text-sm font-bold text-navy"
             >
-              <T>Conocer Proyecto Génesis</T>
+              <T>Ver Proyecto Génesis</T>
               <ArrowUpRight className="size-4" />
             </Link>
             <Link
