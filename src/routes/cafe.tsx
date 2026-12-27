@@ -24,12 +24,12 @@ export const Route = createFileRoute("/cafe")({
 });
 
 const products = [
-  "Hallacas",
-  "Bollos",
-  "Cachapas",
-  "Tequeños",
-  "Pastelitos",
-  "Empanadas",
+  { name: "Hallacas", src: "/cafe/hallaca.jpg", alt: "Hallacas venezolanas" },
+  { name: "Bollos", src: "/cafe/bollo.jpg", alt: "Bollos" },
+  { name: "Cachapas", src: "/cafe/cachapa.jpg", alt: "Cachapas" },
+  { name: "Tequeños", src: "/cafe/tequenos.jpg", alt: "Tequeños" },
+  { name: "Pastelitos", src: "/cafe/pastelitos.jpg", alt: "Pastelitos" },
+  { name: "Empanadas", src: "/cafe/empanada.jpg", alt: "Empanadas" },
 ] as const;
 
 function CafePage() {
@@ -42,89 +42,84 @@ function CafePage() {
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-6 lg:py-20">
-        <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-          <img
-            src="/cafe/productos.jpg"
-            alt="Productos de Café V.N.E.: hallacas, bollos, cachapas, tequeños, pastelitos y empanadas."
-            className="w-full rounded-card border border-line object-cover dark:border-white/10"
-            width={1080}
-            height={1350}
-          />
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-gold/10 px-3 py-1 text-xs font-bold tracking-wider text-gold-deep uppercase">
-              <Coffee className="size-4" />
-              <T>Lo que vendemos</T>
-            </div>
-            <h2 className="mt-4 font-display text-3xl text-navy dark:text-cream sm:text-4xl">
-              <T>Productos venezolanos</T>
-            </h2>
-            <p className="editorial-justify mt-4 text-lg leading-relaxed text-mist dark:text-cream/80">
-              <T>Compra nuestros productos y apoya el Proyecto Génesis.</T>
-            </p>
-            <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {products.map((name) => (
-                <li
-                  key={name}
-                  className="rounded-card border border-line bg-card px-4 py-3 text-center text-sm font-semibold text-navy dark:border-white/10 dark:bg-navy dark:text-cream"
-                >
-                  <T>{name}</T>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-6 text-sm font-medium tracking-wide text-mist dark:text-cream/70">
-              <T>Hallacas · Bollos · Cachapas · Tequeños · Pastelitos · Empanadas</T>
-            </p>
+        <div className="mb-10 text-center">
+          <div className="inline-flex items-center gap-2 rounded-full bg-gold/10 px-3 py-1 text-xs font-bold tracking-wider text-gold-deep uppercase">
+            <Coffee className="size-4" />
+            <T>Lo que vendemos</T>
           </div>
+          <h2 className="mt-4 font-display text-3xl text-navy dark:text-cream sm:text-4xl">
+            <T>Productos venezolanos</T>
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-mist dark:text-cream/80">
+            <T>Compra nuestros productos y apoya el Proyecto Génesis.</T>
+          </p>
         </div>
+
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {products.map((product) => (
+            <article
+              key={product.name}
+              className="overflow-hidden rounded-card border border-line bg-card dark:border-white/10 dark:bg-navy"
+            >
+              <img
+                src={product.src}
+                alt={product.alt}
+                className="aspect-[4/3] w-full object-cover"
+                width={800}
+                height={600}
+              />
+              <div className="p-5 text-center">
+                <h3 className="font-display text-xl font-semibold text-navy dark:text-cream">
+                  <T>{product.name}</T>
+                </h3>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <p className="mt-8 text-center text-sm font-medium tracking-wide text-mist dark:text-cream/70">
+          <T>Hallacas · Bollos · Cachapas · Tequeños · Pastelitos · Empanadas</T>
+        </p>
       </section>
 
       <section className="bg-navy text-cream">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:py-20">
-          <div>
-            <p className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
-              <T>Por cada producto</T>
-            </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-4xl">
-              <T>$1 por cada producto</T>
-            </h2>
-            <p className="mt-4 text-lg leading-relaxed text-cream/85">
-              <T>Por cada producto que compres, destinamos $1 al Proyecto de Ley Riqueza VNE.</T>
-            </p>
-            <p className="mt-4 leading-relaxed text-cream/75">
-              <T>Una iniciativa de la Fundación Venezuela Nueva Esperanza LLC</T>
-            </p>
-            <p className="mt-6 inline-block rounded-full bg-gold px-5 py-2 font-display text-xl font-semibold text-navy">
-              <T>Meta: $5 millones</T>
-            </p>
-            <p className="mt-4 text-cream/80">
-              <T>Una comunidad para inmigrantes con propósito.</T>
-            </p>
-            <p className="mt-2 font-display text-xl italic text-gold">
-              <T>Por un mejor futuro</T>
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link
-                to="/genesis"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-6 text-sm font-bold text-navy"
-              >
-                <T>Ver Proyecto Génesis</T>
-                <ArrowUpRight className="size-4" />
-              </Link>
-              <Link
-                to="/donaciones"
-                className="inline-flex h-12 items-center justify-center rounded-full border border-cream/40 px-6 text-sm font-bold"
-              >
-                <T>Apoyar los proyectos</T>
-              </Link>
-            </div>
+        <div className="mx-auto max-w-4xl px-5 py-16 text-center sm:px-6 lg:py-20">
+          <p className="text-xs font-bold tracking-[0.2em] text-gold uppercase">
+            <T>Por cada producto</T>
+          </p>
+          <h2 className="mt-3 font-display text-3xl sm:text-4xl">
+            <T>$1 por cada producto</T>
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-cream/85">
+            <T>Por cada producto que compres, destinamos $1 al Proyecto de Ley Riqueza VNE.</T>
+          </p>
+          <p className="mt-4 leading-relaxed text-cream/75">
+            <T>Una iniciativa de la Fundación Venezuela Nueva Esperanza LLC</T>
+          </p>
+          <p className="mt-6 inline-block rounded-full bg-gold px-5 py-2 font-display text-xl font-semibold text-navy">
+            <T>Meta: $5 millones</T>
+          </p>
+          <p className="mt-4 text-cream/80">
+            <T>Una comunidad para inmigrantes con propósito.</T>
+          </p>
+          <p className="mt-2 font-display text-xl italic text-gold">
+            <T>Por un mejor futuro</T>
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link
+              to="/genesis"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-6 text-sm font-bold text-navy"
+            >
+              <T>Ver Proyecto Génesis</T>
+              <ArrowUpRight className="size-4" />
+            </Link>
+            <Link
+              to="/donaciones"
+              className="inline-flex h-12 items-center justify-center rounded-full border border-cream/40 px-6 text-sm font-bold"
+            >
+              <T>Apoyar los proyectos</T>
+            </Link>
           </div>
-          <img
-            src="/cafe/info.jpg"
-            alt="Afiche informativo de Café V.N.E.: un dólar por cada producto."
-            className="w-full rounded-card border border-white/10 object-cover"
-            width={1080}
-            height={1350}
-          />
         </div>
       </section>
 
