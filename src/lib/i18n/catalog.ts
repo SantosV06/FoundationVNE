@@ -1401,4 +1401,57 @@ export const catalog: Record<string, readonly [string, string]> = {
     "This approach is brought together in a single, integrated project. Proyecto Génesis combines capacity-building, community organization and productive activity. Within it, Casas VNE is the territorial dimension: a model for educating children and young people, engaging adults, fostering community collaboration and connecting productive sectors. The proposed agritourism pilot in rural New York will test, on a controlled scale, the relationship between production, services, revenue and reinvestment. Expansion will depend on demonstrable results and feasibility.",
     "Essa abordagem se articula em um único projeto integrado. O Proyecto Génesis reúne o desenvolvimento de capacidades, a organização comunitária e a atividade produtiva. Nele, as Casas VNE constituem a dimensão territorial: um modelo de formação para crianças e jovens, participação de adultos, colaboração comunitária e articulação de setores produtivos. O projeto-piloto de agroturismo proposto em uma zona rural de Nova York permitirá validar, em escala controlada, a relação entre produção, serviços, receitas e reinvestimento. A expansão dependerá de resultados e viabilidade demonstráveis.",
   ],
+
+  "Café V.N.E.": ["Café V.N.E.", "Café V.N.E."],
+  "Café V.N.E. | Fundación VNE": ["Café V.N.E. | Fundación VNE", "Café V.N.E. | Fundación VNE"],
+  "Compra con propósito": ["Buy with purpose", "Compre com propósito"],
+  "Hallacas, bollos, cachapas, tequeños, pastelitos y empanadas. Cada compra apoya el Proyecto Génesis.": [
+    "Hallacas, bollos, cachapas, tequeños, pastelitos and empanadas. Every purchase supports Proyecto Génesis.",
+    "Hallacas, bollos, cachapas, tequeños, pastelitos e empanadas. Cada compra apoia o Proyecto Génesis.",
+  ],
+  "Lo que vendemos": ["What we sell", "O que vendemos"],
+  "Productos venezolanos": ["Venezuelan products", "Produtos venezuelanos"],
+  Hallacas: ["Hallacas", "Hallacas"],
+  Bollos: ["Bollos", "Bollos"],
+  Cachapas: ["Cachapas", "Cachapas"],
+  Tequeños: ["Tequeños", "Tequeños"],
+  Pastelitos: ["Pastelitos", "Pastelitos"],
+  Empanadas: ["Empanadas", "Empanadas"],
+  "Hallacas · Bollos · Cachapas · Tequeños · Pastelitos · Empanadas": [
+    "Hallacas · Bollos · Cachapas · Tequeños · Pastelitos · Empanadas",
+    "Hallacas · Bollos · Cachapas · Tequeños · Pastelitos · Empanadas",
+  ],
+  "Por cada producto": ["For each product", "Por cada produto"],
+  "$1 por cada producto": ["$1 for each product", "$1 por cada produto"],
+  "Por cada producto que compres, destinamos $1 al Proyecto de Ley Riqueza VNE.": [
+    "For every product you buy, we allocate $1 to the Proyecto de Ley Riqueza VNE.",
+    "Por cada produto que você comprar, destinamos $1 ao Proyecto de Ley Riqueza VNE.",
+  ],
+  "Una iniciativa de la Fundación Venezuela Nueva Esperanza LLC": [
+    "An initiative of Fundación Venezuela Nueva Esperanza LLC",
+    "Uma iniciativa da Fundación Venezuela Nueva Esperanza LLC",
+  ],
+  "Meta: $5 millones": ["Goal: $5 million", "Meta: $5 milhões"],
+  "Una comunidad para inmigrantes con propósito.": [
+    "A community for immigrants with purpose.",
+    "Uma comunidade para imigrantes com propósito.",
+  ],
+  "Por un mejor futuro": ["For a better future", "Por um futuro melhor"],
+  "Compra nuestros productos y apoya el Proyecto Génesis.": [
+    "Buy our products and support Proyecto Génesis.",
+    "Compre nossos produtos e apoie o Proyecto Génesis.",
+  ],
+  "Cómo pedir": ["How to order", "Como pedir"],
+  "Consultas y pedidos por los teléfonos de la fundación.": [
+    "Questions and orders through the foundation's phone numbers.",
+    "Consultas e pedidos pelos telefones da fundação.",
+  ],
+  "Productos de Café V.N.E.: hallacas, bollos, cachapas, tequeños, pastelitos y empanadas.": [
+    "Café V.N.E. products: hallacas, bollos, cachapas, tequeños, pastelitos and empanadas.",
+    "Produtos do Café V.N.E.: hallacas, bollos, cachapas, tequeños, pastelitos e empanadas.",
+  ],
+  "Afiche informativo de Café V.N.E.: un dólar por cada producto.": [
+    "Café V.N.E. informational poster: one dollar for each product.",
+    "Cartaz informativo do Café V.N.E.: um dólar por cada produto.",
+  ],
 };
