@@ -1,16 +1,10 @@
 
 
 
-
-
-
-
-
-
-
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TeapotRouteImport } from './routes/418'
+import { Route as CafeRouteImport } from './routes/cafe'
 import { Route as CasasRouteImport } from './routes/casas'
 import { Route as DonacionesRouteImport } from './routes/donaciones'
 import { Route as GenesisRouteImport } from './routes/genesis'
@@ -24,6 +18,11 @@ import { Route as LegalSlugRouteImport } from './routes/legal.$slug'
 const TeapotRoute = TeapotRouteImport.update({
   id: '/418',
   path: '/418',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CafeRoute = CafeRouteImport.update({
+  id: '/cafe',
+  path: '/cafe',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -79,6 +78,7 @@ const LegalSlugRoute = LegalSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/418': typeof TeapotRoute
+  '/cafe': typeof CafeRoute
   '/': typeof IndexRoute
   '/casas': typeof CasasRoute
   '/donaciones': typeof DonacionesRoute
@@ -92,6 +92,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/418': typeof TeapotRoute
+  '/cafe': typeof CafeRoute
   '/': typeof IndexRoute
   '/casas': typeof CasasRoute
   '/donaciones': typeof DonacionesRoute
@@ -105,6 +106,7 @@ export interface FileRoutesByTo {
 }
 export interface FileRoutesById {
   '/418': typeof TeapotRoute
+  '/cafe': typeof CafeRoute
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/casas': typeof CasasRoute
@@ -121,6 +123,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/418'
+    | '/cafe'
     | '/'
     | '/casas'
     | '/donaciones'
@@ -134,6 +137,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/418'
+    | '/cafe'
     | '/'
     | '/casas'
     | '/donaciones'
@@ -147,6 +151,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/418'
+    | '/cafe'
     | '/'
     | '/casas'
     | '/donaciones'
@@ -161,6 +166,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   TeapotRoute: typeof TeapotRoute
+  CafeRoute: typeof CafeRoute
   IndexRoute: typeof IndexRoute
   CasasRoute: typeof CasasRoute
   DonacionesRoute: typeof DonacionesRoute
@@ -180,6 +186,13 @@ declare module '@tanstack/react-router' {
       path: '/418'
       fullPath: '/418'
       preLoaderRoute: typeof TeapotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cafe': {
+      id: '/cafe'
+      path: '/cafe'
+      fullPath: '/cafe'
+      preLoaderRoute: typeof CafeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -257,6 +270,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   TeapotRoute: TeapotRoute,
+  CafeRoute: CafeRoute,
   IndexRoute: IndexRoute,
   CasasRoute: CasasRoute,
   DonacionesRoute: DonacionesRoute,
